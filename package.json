@@ -1,16 +1,21 @@
 {
   "name": "webrun",
-  "displayName": "WebRun",
-  "description": "Auto-detect project types and run dev servers with one click. Supports React, Vue, Next.js, Angular, Node.js, Python, and more!",
+  "displayName": "WebRun - One-Click Dev Server",
+  "description": "🚀 One-click dev server for any project! Auto-detects React, Vue, Next.js, Node.js, Python, and more. No more terminal commands!",
   "version": "1.0.0",
-  "publisher": "your-publisher-name",
+  "publisher": "YOUR_PUBLISHER_ID",
   "icon": "images/icon.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-username/webrun"
+    "url": "https://github.com/codewithmishu/WebRun.git"
   },
+  "bugs": {
+    "url": "https://github.com/codewithmishu/WebRun/issues"
+  },
+  "homepage": "https://github.com/codewithmishu/WebRun#readme",
+  "license": "MIT",
   "engines": {
-    "vscode": "^1.108.1"
+    "vscode": "^1.85.0"
   },
   "categories": [
     "Other",
@@ -18,29 +23,24 @@
     "Debuggers"
   ],
   "keywords": [
-    "live server",
     "dev server",
+    "live server",
     "react",
     "vue",
-    "next.js",
-    "node.js",
+    "nextjs",
+    "vite",
     "python",
     "flask",
     "django",
-    "vite",
-    "run",
-    "start",
-    "web development"
+    "fastapi",
+    "auto-detect",
+    "one-click",
+    "development"
   ],
   "activationEvents": [
-    "workspaceContains:**/package.json",
-    "workspaceContains:**/index.html",
-    "workspaceContains:**/requirements.txt",
-    "workspaceContains:**/manage.py",
-    "workspaceContains:**/main.py",
-    "workspaceContains:**/app.py"
+    "onStartupFinished"
   ],
-  "main": "./dist/extension.js",
+  "main": "./out/extension.js",
   "contributes": {
     "commands": [
       {
