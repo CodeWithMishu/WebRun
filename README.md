@@ -4,7 +4,7 @@
 
 WebRun automatically detects your project type and runs the appropriate development server with a single click. No more remembering commands or switching between terminals.
 
-![WebRun Demo](images/demo.gif)
+![WebRun](images/icon.png)
 
 ## ✨ Features
 
